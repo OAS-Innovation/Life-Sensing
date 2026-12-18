@@ -1,0 +1,38 @@
+{
+  "order": "GHFECDAB",
+  "tiles": {
+    "A": {
+      "factor": 13823,
+      "sign": -1
+    },
+    "B": {
+      "factor": 56042,
+      "sign": -1
+    },
+    "C": {
+      "factor": 13951,
+      "sign": -1
+    },
+    "D": {
+      "factor": 56374,
+      "sign": -1
+    },
+    "E": {
+      "factor": 13935,
+      "sign": 1
+    },
+    "F": {
+      "factor": 52572,
+      "sign": 1
+    },
+    "G": {
+      "factor": 14860,
+      "sign": 1
+    },
+    "H": {
+      "factor": 56535,
+      "sign": 1
+    }
+  },
+  "referenceMassKg": 0.55
+}

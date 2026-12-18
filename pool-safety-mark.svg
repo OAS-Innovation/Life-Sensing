@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 128" fill="none" role="img" aria-label="Pool safety shield">
+  <defs><linearGradient id="wave" x1="15" y1="15" x2="111" y2="117" gradientUnits="userSpaceOnUse"><stop stop-color="#EDF6FA"/><stop offset=".47" stop-color="#5BDCE6"/><stop offset="1" stop-color="#1688AE"/></linearGradient><linearGradient id="shield" x1="19" y1="60" x2="106" y2="64" gradientUnits="userSpaceOnUse"><stop stop-color="#F5FCFF"/><stop offset=".45" stop-color="#F1F8FB"/><stop offset=".48" stop-color="#54D6E4"/><stop offset="1" stop-color="#22B4D1"/></linearGradient></defs>
+  <g stroke="#37D2E6" stroke-linecap="round" stroke-width="5.5"><path d="M28 21Q60 -5 92 21"/><path d="M38 30Q60 12 82 30"/><path d="M49 39Q60 30 71 39"/></g>
+  <path d="M16 49Q38 43 59 32Q83 45 105 48V66Q105 101 60 122Q15 101 15 66V49Z" stroke="url(#shield)" stroke-width="6.5" stroke-linejoin="round"/>
+  <circle cx="77" cy="64" r="9" fill="#F0F8FC"/>
+  <path d="M28 73 49 59Q56 55 61 58L69 67 54 67 47 65 35 76Z" fill="#F0F8FC"/>
+  <path d="M20 83Q34 77 49 84Q60 91 73 84Q87 77 103 83M24 94Q40 87 56 94Q74 102 95 92M33 105Q50 98 63 105Q75 110 86 104" stroke="url(#wave)" stroke-width="6.5" stroke-linecap="round"/>
+</svg>
